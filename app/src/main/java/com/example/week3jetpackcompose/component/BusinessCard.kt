@@ -52,10 +52,9 @@ fun BusinessCard() {
     ) {
         Column(
             Modifier.padding(18.dp),
-            verticalArrangement = Arrangement.Center,
+            verticalArrangement = Arrangement.spacedBy(20.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-//            val localContext = LocalContext.current
             Image(
                 painterResource(R.drawable.eyad),
                 contentDescription = null,
@@ -64,14 +63,9 @@ fun BusinessCard() {
                     .clip(CircleShape)
                     .size(80.dp)
             )
-            Spacer(Modifier.size(20.dp))
-            Text("Eyad Yehia")
-            Text("Software Engineer")
-            Spacer(Modifier.size(20.dp))
+            TitleInfo("Eyad Yehia","Software Engineer")
             HorizontalDivider(thickness = 2.dp)
-            Spacer(Modifier.size(20.dp))
             ContactInfoLayout(5.dp)
-            Spacer(Modifier.size(20.dp))
             HorizontalDivider(thickness = 2.dp)
 
 
@@ -113,6 +107,16 @@ fun ContactInfoLayout(spaceBetween: Dp){
         ContactInfoComponent(R.drawable.ic_location,"Cairo, Egypt")
     }
 
+}
+
+@Composable
+fun TitleInfo(name: String, title: String){
+    Column(
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text(name)
+        Text(title)
+    }
 }
 
 @Preview(showBackground = false)
