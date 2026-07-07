@@ -34,7 +34,7 @@ fun BusinessCard(){
 
     ) {
         Column(
-            Modifier.padding(20.dp),
+            Modifier.padding(18.dp),
             verticalArrangement = Arrangement.spacedBy(20.dp)
         ) {
             val localContext = LocalContext.current
